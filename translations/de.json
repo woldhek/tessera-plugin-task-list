@@ -1,0 +1,31 @@
+{
+  "_meta": { "name": "Deutsch" },
+  "screen": {
+    "no_tasks": "Nichts auf dieser Liste",
+    "choose_list": "Wähle eine To-do-Liste für diese Kachel",
+    "loading": "Lädt…",
+    "failed": "Liste konnte nicht geladen werden",
+    "more": "{n} weitere",
+    "today": "Heute",
+    "overdue": "Überfällig",
+    "page": "{page} / {pages}",
+    "confirm_done": "Als erledigt markieren?",
+    "confirm_open": "Als nicht erledigt markieren?",
+    "cancel": "Abbrechen",
+    "tick": "Erledigt",
+    "untick": "Nicht erledigt"
+  },
+  "app": {
+    "name": "Aufgabenliste",
+    "summary": "Deine Home-Assistant-To-do-Listen auf dem Bildschirm: Aufgaben als erledigt markieren und durch die ganze Liste blättern.",
+    "task_list": "Aufgaben",
+    "tile_example": "Einkaufen, Klempner anrufen",
+    "show_completed": "Erledigte Aufgaben anzeigen",
+    "show_completed_hint": "Erledigte Aufgaben bleiben unten auf der Kachel, bis du sie in Home Assistant entfernst.",
+    "card_name": "Ganze Liste",
+    "tick_off": "Aufgaben können als erledigt markiert werden",
+    "tick_off_hint": "Aus: Die Liste ist nur zum Lesen, und ein Tippen irgendwo öffnet die ganze Liste.",
+    "confirm": "Vor dem Markieren nachfragen",
+    "confirm_hint": "Ein Popup fragt vorher nach, damit eine Aufgabe nicht versehentlich als erledigt (oder nicht erledigt) markiert wird."
+  }
+}
